@@ -4440,6 +4440,9 @@
   "/fanqienovel/page/:bookId": [
     "TonyRL"
   ],
+  "/fanxinzhui/episodelist/:id": [
+    "dq19871123"
+  ],
   "/fanxinzhui/": [
     "nczitzk"
   ],
@@ -4976,6 +4979,12 @@
   ],
   "/hckrnews/:filter?": [
     "Rjnishant530"
+  ],
+  "/hdmuseum/news/:type": [
+    "magazian"
+  ],
+  "/hdmuseum/exhibition/:type": [
+    "magazian"
   ],
   "/hebeimuseum/list/:type?": [
     "magazian"

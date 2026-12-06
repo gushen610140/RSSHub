@@ -1171,6 +1171,7 @@ export type RoutePath =
   | `/fantia/user/:id`
   | `/fantube/r18/creator/:identifier`
   | `/fanxinzhui/`
+  | `/fanxinzhui/episodelist/:id`
   | `/farcaster/user/:username`
   | `/farmatters/:locale?`
   | `/farmatters/:type/:id/:locale?`
@@ -1646,6 +1647,8 @@ export type RoutePath =
   | `/hbut/news/:type`
   | `/hbut/scs/:type`
   | `/hckrnews/:filter?`
+  | `/hdmuseum/exhibition/:type`
+  | `/hdmuseum/news/:type`
   | `/hdu/auto/:type?`
   | `/hdu/cs`
   | `/hdu/cs/pg`
